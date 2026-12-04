@@ -1,0 +1,2 @@
+C++ based, C++ V17 just GDI health box esp overlay, currently only works in Baseplate, literally takes 10 lines of code to fix, if this blows up enough with 5 stars ill just fix it for everybody<img width="1024" height="569" alt="image" src="https://github.com/user-attachments/assets/18e409dc-96b6-4018-a8ec-e4278b2ec615" />
+the esp is not this fucked up LMFAO just bad photo. all offsets are current from 12/4/2026 3:33pm est 
